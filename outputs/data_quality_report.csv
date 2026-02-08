@@ -1,0 +1,8 @@
+rule,passed,violations
+deal_amount_positive,True,0
+sales_cycle_nonnegative,True,0
+created_before_closed,True,0
+outcome_valid,True,0
+stage_valid,True,0
+lead_source_valid,True,0
+product_type_valid,True,0

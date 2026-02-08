@@ -1,0 +1,24 @@
+feature,dimension,segment,direction,odds_ratio,recommended_playbook
+cat__deal_stage_Negotiation,deal_stage,Negotiation,positive,1.087675987584835,Stage-specific enablement playbook
+cat__industry_FinTech,industry,FinTech,positive,1.062518614682045,Vertical playbook (messaging + proof points)
+cat__deal_stage_Closed,deal_stage,Closed,positive,1.0622820238492061,Stage-specific enablement playbook
+num__deal_amount,deal_amount,numeric,positive,1.0346744378723292,Pricing/discount guidance
+cat__lead_source_Inbound,lead_source,Inbound,positive,1.0339410771709834,Lead source playbook (qualification + routing)
+cat__lead_source_Outbound,lead_source,Outbound,positive,1.0182791933721989,Lead source playbook (qualification + routing)
+cat__industry_HealthTech,industry,HealthTech,positive,1.01685556752624,Vertical playbook (messaging + proof points)
+cat__product_type_Core,product_type,Core,positive,1.0042843132535533,Product positioning playbook
+cat__region_APAC,region,APAC,positive,1.0008290202082721,Regional playbook (localization + enablement)
+cat__deal_stage_Demo,deal_stage,Demo,negative,0.9848036692643417,Stage-specific enablement playbook
+cat__region_Europe,region,Europe,negative,0.9791905136603583,Regional playbook (localization + enablement)
+cat__region_India,region,India,negative,0.9775491266961025,Regional playbook (localization + enablement)
+cat__industry_Ecommerce,industry,Ecommerce,negative,0.9775365889433979,Vertical playbook (messaging + proof points)
+cat__product_type_Pro,product_type,Pro,negative,0.970264292428699,Product positioning playbook
+num__sales_cycle_days,sales_cycle_days,numeric,negative,0.9645970914696096,Cycle-time intervention triggers
+cat__region_North America,region,North America,negative,0.9579698103229074,Regional playbook (localization + enablement)
+cat__industry_SaaS,industry,SaaS,negative,0.9434321214529415,Vertical playbook (messaging + proof points)
+cat__deal_stage_Proposal,deal_stage,Proposal,negative,0.942261506543204,Stage-specific enablement playbook
+cat__product_type_Enterprise,product_type,Enterprise,negative,0.9418262140886412,Product positioning playbook
+cat__lead_source_Partner,lead_source,Partner,negative,0.9358279104392946,Lead source playbook (qualification + routing)
+cat__lead_source_Referral,lead_source,Referral,negative,0.931448502804437,Lead source playbook (qualification + routing)
+cat__industry_EdTech,industry,EdTech,negative,0.9210389640425792,Vertical playbook (messaging + proof points)
+cat__deal_stage_Qualified,deal_stage,Qualified,negative,0.855966999188162,Stage-specific enablement playbook

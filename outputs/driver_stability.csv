@@ -1,0 +1,11 @@
+feature,pos_sign_rate,neg_sign_rate,n_iter
+cat__deal_stage_Negotiation,0.84,0.16,50
+cat__industry_FinTech,0.94,0.06,50
+cat__deal_stage_Closed,0.78,0.22,50
+num__deal_amount,0.94,0.06,50
+cat__lead_source_Inbound,0.6,0.4,50
+cat__lead_source_Outbound,0.34,0.66,50
+cat__industry_HealthTech,0.22,0.78,50
+cat__product_type_Core,0.28,0.72,50
+cat__region_APAC,0.26,0.74,50
+cat__deal_stage_Demo,0.54,0.46,50
